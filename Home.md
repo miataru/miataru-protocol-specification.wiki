@@ -2,7 +2,7 @@ Welcome to the Miataru - 見当たる wiki!
 
 This wiki will include all old and new versions of the miataru protocol specification. It's meant to be a place for comment and discussion.
 
-### Why Miataru?
+## Why Miataru?
 
 When Google closed it’s Latitude service it suddenly became apparent to me how much I used that service and how many processes in daily live are already relying on the location of persons.
 
@@ -16,7 +16,7 @@ I can give some examples:
 
 Miataru or 見当たる is Japanese and means "be found" or "to come across" and it's meant to be a set of tools to allow the user to track locations and choose how to work with the data as well as how data is stored if at all.
 
-### What is it supposed to be?
+## What is it supposed to be?
 
 Miataru is:
 
@@ -26,5 +26,28 @@ Miataru is:
   * A server that makes available a given amount of location history, if the user wants that (not by default)
   * A server that offers through simple GET requests the location of a particular device and eventually a location history of configurable length/duration
   * The server component will be released as open source software (BSD license, free-for-all) – the protocol itself will be documented so that any self-written server can be used as well
+* Client
+  * The client software is preferably installed on a mobile device like an iPhone or an Android phone. It’s constantly recording and reporting location updates, configurable to the likings of the user. The main featureset of a mobile client is:
+  * Runs continuously and reports locations to the Miataru server depending on the following different strategy patterns to save power on a mobile device.
+  * The client software can also be a browser client / html5 application.
+  * The Client User Interface is as simple as possible and allows the user to manage a list of other devices he can display on a map view as well as all the basic configuration steps.
+  * A first-run set-up is included so a new user can immediately start using the service → a pre-defined Miataru server is available in the UI
+
+## the Miataru protocol specification
+
+To report and retrieve location data a very simple protocol is being used. This protocol transports JSON formatted data using HTTP / HTTPS.
+
+### Versioning
+
+The Miataru Protocol is versioned using a custom URL scheme. So each supported version will be reachable through it’s own version URL. For example:
+
+https://service.miataru.com/v1/GetLocation
+
+This would address version 1 of the GetLocation method on the service.miataru.com service URL.
+
+When there are new versions coming up they can be accessed changing the /v1/ part to the respective version string.
+
+Each version will be subject to an extra chapter in this document and a new version is based upon the previous version. So all unchanged methods might not be described in addition.
+
 
 * [[Version 1|Miataru protocol version 1]]
