@@ -41,13 +41,12 @@ To report and retrieve location data a very simple protocol is being used. This 
 
 The Miataru Protocol is versioned using a custom URL scheme. So each supported version will be reachable through it’s own version URL. For example:
 
-https://service.miataru.com/v1/GetLocation
+`https://service.miataru.com/v1/GetLocation`
 
 This would address version 1 of the GetLocation method on the service.miataru.com service URL.
 
 When there are new versions coming up they can be accessed changing the /v1/ part to the respective version string.
 
 Each version will be subject to an extra chapter in this document and a new version is based upon the previous version. So all unchanged methods might not be described in addition.
-
 
 * [[Version 1|Miataru protocol version 1]]
