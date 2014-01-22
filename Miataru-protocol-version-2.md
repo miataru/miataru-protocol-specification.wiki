@@ -13,5 +13,6 @@ Version 2 of the specification is built with the following goals and features in
 * added security in terms of the possibility to report locations on behalf of others
 * server-side generation of server unique device codes
 * server-side generation of server unique qr codes
+* inter-client messaging
 
 # Methods
