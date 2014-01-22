@@ -49,4 +49,5 @@ When there are new versions coming up they can be accessed changing the /v1/ par
 
 Each version will be subject to an extra chapter in this document and a new version is based upon the previous version. So all unchanged methods might not be described in addition.
 
-* [[Version 1|Miataru protocol version 1]]
+* [[Version 1 - currently stable|Miataru protocol version 1]]
+* [[Version 2 - request for comment|Miataru protocol version 2]]
