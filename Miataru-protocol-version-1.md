@@ -1,5 +1,11 @@
 # Miataru Protocol Version 1 /v1/
 
+## General Information
+
+All requests towards the Miataru server need to be done in JSON. Every request needs to have the following HTTP header set:
+
+`Content-Type: application/json`
+
 ## Location Updates /v1/UpdateLocation
 
 A single location update request POST body looks like this:
