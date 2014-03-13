@@ -35,7 +35,7 @@ Miataru is:
 
 ## the Miataru protocol specification
 
-To report and retrieve location data a very simple protocol is being used. This protocol transports JSON formatted data using HTTP / HTTPS.
+To report and retrieve location data a very simple protocol is being used. This protocol transports JSON formatted data using HTTP / HTTPS. So do not forget to set the Content-Type to "application/json" when doing requests towards the Miataru server.
 
 ### Versioning
 
