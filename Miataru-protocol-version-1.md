@@ -106,6 +106,10 @@ The content of that HTTP or HTTPS POST request contains the following JSON forma
 
 ```json
 {
+	"MiataruConfig": 
+    	{
+    	    "RequestMiataruDeviceID": "6140c3c0-4a7d-40d2-99ab-39414cac3509"
+  	},
 	"MiataruGetLocation": [{
 		"Device":"7b8e6e0ee5296db345162dc2ef652c1350761823"
 	},
@@ -122,6 +126,10 @@ This example asks for the last known locations of two devices (7b8… and b0d…
 
 ```json
 {
+	"MiataruConfig": 
+    	{
+    	    "RequestMiataruDeviceID": "6140c3c0-4a7d-40d2-99ab-39414cac3509"
+  	},
 	"MiataruLocation": [{
 		"Device": "7b8e6e0ee5296db345162dc2ef652c1350761823",
 		"Timestamp": "1376735651302",
@@ -159,6 +167,10 @@ For example:
 
 ```json
 {
+	"MiataruConfig": 
+    	{
+    	    "RequestMiataruDeviceID": "6140c3c0-4a7d-40d2-99ab-39414cac3509"
+  	},
 	"MiataruGetLocationHistory": {
 		"Device":"7b8e6e0ee5296db345162dc2ef652c1350761823",
 		"Amount":"25"
@@ -203,5 +215,23 @@ If the server was unable to find a Location History for this device (maybe there
 		"MiataruNoLocation": [{
 		"Device": " 7b8e6e0ee5296db345162dc2ef652c1350761823"
 	}]
+}
+```
+
+## Retrieving Visitor History /v1/GetVisitorHistory
+
+Visitor History is stored on the server with every request to the location or location history information of a device.
+
+There is a server-side setting that controls up to how many Visitors the server is storing in the Visitor History before it removes the oldest one.
+
+To request the Visitor History of a particular device the client sends the following POST request to the GetVisitorHistory service URL.
+
+Example Request:
+```json
+{
+    "MiataruGetVisitorHistory": {
+        "Device": "7b8e6e0ee5296db345162dc2ef652c1350761823",
+        "Amount": "25"
+    }
 }
 ```
